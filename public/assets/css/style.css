@@ -16237,7 +16237,33 @@ select option {
 .ex-region span { font-family: var(--ex-display); font-weight: 700; font-size: 0.92rem; color: var(--ex-navy-mid); }
 
 /* Image placeholder. Swap the text for <img src="..." alt="..."> */
-.ex-flag {
+.ex-flags {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 0 auto 16px;
+}
+.ex-flags img {
+  display: block;
+  width: 48px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid rgba(10, 14, 46, 0.08);
+  box-shadow: 0 2px 8px rgba(10, 14, 46, 0.18);
+  transition: transform 0.3s ease;
+}
+.ex-flags--single img {
+  width: 64px;
+  height: 44px;
+  border-radius: 6px;
+}
+.ex-card:hover .ex-flags img {
+  transform: translateY(-2px);
+}
+/* .ex-flag {
   width: 56px;
   height: 38px;
   margin: 0 auto 10px;
@@ -16251,7 +16277,7 @@ select option {
   font-weight: 600;
 }
 .ex-flag img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.ex-flag--lg { width: 64px; height: 44px; margin-bottom: 16px; }
+.ex-flag--lg { width: 64px; height: 44px; margin-bottom: 16px; } */
 
 /* ---------- Cards (same feel as .gm-card) ---------- */
 .ex-grid { display: grid; gap: 24px; }
